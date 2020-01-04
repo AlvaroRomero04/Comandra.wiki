@@ -1,0 +1,1 @@
+Comandra es la protagonista del juego. Ella se mueve por el pasillo central, así que dale con el táser cuando su energía sea menor que 50
